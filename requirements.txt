@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+yfinance
+pandas_ta
+scikit-learn
+pykiteconnect
+python-telegram-bot==13.17
+twilio
+flask
+tqdm

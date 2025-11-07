@@ -1,0 +1,9 @@
+# railway.toml
+[build]
+builder = "python"
+
+[env]
+PORT = "5000"
+
+[deploy]
+startCommand = "python src/webhook/twilio_webhook.py"
